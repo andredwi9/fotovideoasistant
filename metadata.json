@@ -2,5 +2,5 @@
   "name": "FotoVideo Assistant",
   "description": "Learn. Capture. Create. Asisten interaktif pembelajaran fotografi dan videografi smartphone untuk pemula, UMKM, dan pelatihan komunitas.",
   "requestFramePermissions": ["camera", "microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }

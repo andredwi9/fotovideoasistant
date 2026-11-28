@@ -171,7 +171,7 @@ export function GuideModule({
                       {lesson.title}
                     </p>
                     <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                      {done ? 'Selesai dipelajari' : 'Belum ditandai selesai'}
+                      {done ? 'Selesai dipelajari' : 'Belum selesai'}
                     </p>
                   </div>
                 </button>
