@@ -1,0 +1,10 @@
+{
+  "name": "FotoVideo Assistant — Learn. Capture. Create.",
+  "short_name": "FotoVideo",
+  "description": "Aplikasi pembelajaran fotografi dan videografi smartphone interaktif.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F1F5F9",
+  "theme_color": "#005AA9",
+  "lang": "id"
+}
